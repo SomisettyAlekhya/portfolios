@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alekhya Somisetty | AI Engineer | Data Scientist</title>
+<style>
+
+/* ===== GLOBAL ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(to right,#f8fbff,#eef3f9);
+    color:#1a1a1a;
+    line-height:1.6;
+}
+
+/* ===== HEADER ===== */
+header{
+    background:rgba(10,25,47,0.95);
+    color:white;
+    padding:18px 0;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.container{
+    width:85%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#64ffda;
+}
+
+/* ===== HERO ===== */
+.hero{
+    height:95vh;
+    background:linear-gradient(135deg,#0a192f,#112240);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h2{
+    font-size:2.7rem;
+    margin-bottom:20px;
+    color:#64ffda;
+}
+
+.hero p{
+    max-width:750px;
+    margin:auto;
+    font-size:1.1rem;
+    opacity:0.9;
+}
+
+/* ===== SECTION ===== */
+.section{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.section h2{
+    font-size:2.2rem;
+    margin-bottom:50px;
+    position:relative;
+}
+
+.section h2::after{
+    content:"";
+    width:60px;
+    height:4px;
+    background:#64ffda;
+    display:block;
+    margin:15px auto;
+    border-radius:5px;
+}
+
+/* ===== GRID ===== */
+.card-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+/* ===== CARD ===== */
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:0.4s ease;
+    text-align:left;
+    border-top:4px solid #64ffda;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+
+.card h3{
+    margin-bottom:12px;
+    color:#0a192f;
+}
+
+.card p{
+    font-size:0.95rem;
+    margin-bottom:10px;
+    color:#444;
+}
+
+/* ===== TECH STACK BADGES ===== */
+.tech-stack{
+    margin-top:10px;
+}
+
+.tech-stack span{
+    display:inline-block;
+    background:#eef3f9;
+    color:#0a192f;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:0.8rem;
+    margin:4px 4px 0 0;
+    font-weight:500;
+}
+
+/* ===== EDUCATION ===== */
+.education-card{
+    max-width:750px;
+    margin:auto;
+}
+
+/* ===== CONTACT ===== */
+.contact{
+    background:#0a192f;
+    color:white;
+}
+
+.contact p{
+    margin:12px 0;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#112240;
+    color:white;
+    text-align:center;
+    padding:18px;
+    font-size:0.9rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    .hero h2{
+        font-size:2rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <h1>Alekhya Somisetty</h1>
+        <nav>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+<section class="hero">
+    <div>
+        <h2 id="typing"></h2>
+        <p>
+            AI Engineer and Data Scientist specializing in Deep Learning, Financial Risk Modeling,
+            Generative AI Systems, and Production-Ready Machine Learning Deployment.
+        </p>
+    </div>
+</section>
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2>AI & Data Science Projects</h2>
+
+    <div class="card-grid">
+
+        <!-- Existing Projects -->
+
+        <div class="card">
+            <h3>Medical Image Classification using CNN</h3>
+            <p>Developed a CNN model achieving 92%+ accuracy for medical image classification with preprocessing and hyperparameter tuning.</p>
+            <div class="tech-stack">
+                <span>Python</span><span>TensorFlow</span><span>Keras</span><span>NumPy</span><span>OpenCV</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Credit Card Fraud Detection System</h3>
+            <p>Developed an end-to-end machine learning pipeline to detect fraudulent financial transactions with optimized precision-recall performance.</p>
+            <div class="tech-stack">
+                <span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>Logistic Regression</span><span>Random Forest</span><span>SVM</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Resume Screening & Categorization Application</h3>
+            <p>Built an NLP-based system to automatically classify resumes into job categories with real-time prediction interface.</p>
+            <div class="tech-stack">
+                <span>Python</span><span>NLP</span><span>TF-IDF</span><span>SVM</span><span>Streamlit</span><span>Joblib</span>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h3>Financial & Business Performance Analytics</h3>
+            <p>Optimized SQL queries using CTEs and window functions to analyze revenue and customer trends.</p>
+            <div class="tech-stack">
+                <span>SQL</span><span>MySQL</span><span>PostgreSQL</span><span>Excel</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Enterprise Generative AI Knowledge Assistant</h3>
+            <p>Developed a Retrieval-Augmented Generation (RAG) system for intelligent document querying and context-aware AI responses.</p>
+            <div class="tech-stack">
+                <span>Python</span><span>LLMs</span><span>RAG</span><span>Embeddings</span><span>Prompt Engineering</span>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <h3>Telegram File Processing Automation</h3>
+            <p>Built end-to-end Telegram bot workflow to process files, convert to Base64, interact with AI APIs, and return transformed outputs.</p>
+            <div class="tech-stack">
+                <span>n8n</span><span>Telegram API</span><span>Google Nano Banana API</span><span>HTTP Requests</span><span>Base64 Encoding</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>AI Chatbot with Memory using n8n</h3>
+            <p>Developed a contextual AI chatbot integrating an AI Agent and OpenAI model with persistent conversational memory.</p>
+            <div class="tech-stack">
+                <span>n8n</span><span>OpenAI Chat Model</span><span>AI Agent</span><span>Memory Nodes</span>
+            </div>
+        </div>
+              <div class="card">
+            <h3>Meta Ads Performance Dashboard</h3>
+            <p>Built executive-level dashboard tracking CTR, ROI, and campaign metrics for strategic decisions.</p>
+            <div class="tech-stack">
+                <span>Power BI</span><span>DAX</span><span>Excel</span><span>Data Modeling</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Annual Sales Executive Dashboard</h3>
+            <p>Transformed transactional data into dynamic executive dashboards uncovering growth patterns.</p>
+            <div class="tech-stack">
+                <span>Excel</span><span>Power Query</span><span>Pivot Tables</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Dockerized Machine Learning Workflow</h3>
+            <p>Containerized a complete machine learning workflow ensuring reproducible and portable deployment environments.</p>
+            <div class="tech-stack">
+                <span>Python</span><span>Scikit-learn</span><span>Docker</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Docker + MySQL Containerized Database Project</h3>
+            <p>Deployed MySQL 8.0 within Docker containers and configured networking, relational schemas, and advanced SQL queries.</p>
+            <div class="tech-stack">
+                <span>Docker</span><span>MySQL 8.0</span><span>SQL</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    </div>
+</section>
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+    <h2>Contact</h2>
+    <p>Email: alekhyasomisetty38@gmail.com</p>
+    <p>Phone: +91 8919355170</p>
+    <p>Location: Bangalore, India</p>
+    <p>LinkedIn: linkedin.com/in/somisetty-alekhya-221701227</p>
+    <p>GitHub: github.com/somisettyalekhya</p>
+</section>
+
+<footer>
+    © 2026 Alekhya Somisetty | AI Engineer | Data Scientist
+</footer>
+
+<script>
+const text = "AI Engineer | Data Scientist | Machine Learning Specialist";
+let i = 0;
+function typingEffect() {
+    if (i < text.length) {
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typingEffect, 70);
+    }
+}
+window.onload = typingEffect;
+</script>
+
+</body>
+</html>
